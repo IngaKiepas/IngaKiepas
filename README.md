@@ -6,7 +6,7 @@
 
 I hold a **BSc in Applied Computer Science**, I completed **postgraduate studies in Big Data**. Currently, I am pursuing a Mater's degree in Big Data at the SGH Warsaw School of Economics!
 
-Although my daily professional work involves a different focus, coding is still one of my hobbies. I enjoy bridging the gap between clean front-end interfaces and back-end data structures.
+Although my daily professional work involves a different focus, coding is still one of my hobbies.
 
 - 📊 **Data enthusiast:** Deeply interested in **Big Data**
 - 🗄️ **Database Proficient:** Experienced in designing and managing **SQL** databases.
